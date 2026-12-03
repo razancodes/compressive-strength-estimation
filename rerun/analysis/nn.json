@@ -1,0 +1,27 @@
+{
+ "n_unique_uci_mixes": 427,
+ "lab_to_nearest_uci": {
+  "Control (OPC)": 1.3481792462016267,
+  "Binary GGBFS": 1.1824955248164055,
+  "Binary fly ash": 1.5544237142116064,
+  "Ternary": 1.3733551442700556
+ },
+ "lab_to_nearest_uci_scm_only": {
+  "Control (OPC)": 1.9570294424061905,
+  "Binary GGBFS": 1.1824955248164055,
+  "Binary fly ash": 1.9488067761240113,
+  "Ternary": 1.3733551442700556
+ },
+ "lab_to_all_uci_median": {
+  "Control (OPC)": 3.7121864699351814,
+  "Binary GGBFS": 3.3754109106122727,
+  "Binary fly ash": 3.443423786747765,
+  "Ternary": 3.2185237133186835
+ },
+ "uci_loo_nearest_median": 0.0949754429404885,
+ "uci_loo_nearest_q25_q75": [
+  0.03712119493488581,
+  0.5611969970332871
+ ],
+ "method": "Euclidean distance in the 7-component (kg/m3) space, each component standardised with the mean and SD of the unique UCI mixes (age excluded)"
+}

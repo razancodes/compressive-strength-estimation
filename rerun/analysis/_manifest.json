@@ -1,0 +1,12 @@
+{
+ "n_units": 1380,
+ "n_groups_complete": 276,
+ "n_groups_dropped": 0,
+ "seeds": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "dropped": []
+}

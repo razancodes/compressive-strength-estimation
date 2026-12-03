@@ -1,0 +1,73 @@
+seed refits done: U_Full_CatBoost.pkl
+seed refits done: U_Full_LightGBM.pkl
+seed refits done: U_Full_XGBoost.pkl
+seed refits done: U_W14_CatBoost.pkl
+seed refits done: U_W14_LightGBM.pkl
+seed refits done: U_W14_XGBoost.pkl
+seed refits done: U_W3_CatBoost.pkl
+seed refits done: U_W3_LightGBM.pkl
+seed refits done: U_W3_XGBoost.pkl
+seed refits done: U_W7_CatBoost.pkl
+seed refits done: U_W7_LightGBM.pkl
+seed refits done: U_W7_XGBoost.pkl
+                               n    MAE   RMSE   bias  MAE_ge3d  bias_ge3d  MAE_3to14d  MAE_28d  bias_28d
+arm      learner                                                                                         
+C        LightGBM           20.0   4.34   6.43   2.45      2.11      -0.26        1.95     2.58     -1.16
+         XGBoost            20.0   2.95   4.03   1.40      1.86      -0.08        1.88     1.78      1.07
+R        LightGBM           20.0   6.22   8.32   4.23      3.68       1.20        3.69     3.67      0.71
+         XGBoost            20.0   4.09   5.10   3.26      3.17       2.13        2.64     4.76      3.72
+U        CatBoost           20.0   3.06   4.28   1.53      1.99       0.08        2.16     1.50      0.32
+         Const              20.0  10.26  12.05  -5.97     10.25     -10.05        7.53    18.42    -18.42
+         LR_eng             20.0   4.11   5.50  -2.47      4.62      -3.21        2.85     9.93     -9.93
+         LR_raw             20.0   4.10   5.77  -2.29      4.63      -2.91        2.47    11.13    -11.13
+         LightGBM           20.0   4.51   6.96   2.89      2.01      -0.02        2.11     1.71      0.20
+         RF                 20.0   4.98   6.52   0.03      3.39      -2.79        3.17     4.08     -4.08
+         XGBoost            20.0   3.64   4.27   1.47      3.07       0.36        3.06     3.13      3.13
+baseline AgeMean_UCI        20.0   6.60   9.22  -5.60      7.80      -7.38        4.66    17.24    -17.24
+         Const_global       20.0  14.38  16.86   6.01     11.14       0.68        8.71    18.42    -18.42
+         EC2_known28_s0.20  20.0  11.83  13.80  11.83     11.08      11.08       14.78     0.00      0.00
+         EC2_known28_s0.25  20.0   9.63  11.45   9.63      9.42       9.42       12.57     0.00      0.00
+         EC2_known28_s0.38  20.0   5.04   7.17   5.03      5.65       5.63        7.54     0.00      0.00
+         WB+EC2_s0.20       20.0   7.63   8.77   1.48      7.26      -0.42        5.17    13.53    -13.53
+         WB+EC2_s0.25       20.0   6.14   7.68  -0.17      6.22      -1.66        3.79    13.53    -13.53
+         WB+EC2_s0.38       20.0   4.98   6.97  -3.61      5.75      -4.50        3.16    13.53    -13.53
+
+28 d predictions by mix (U arm):
+ learner         CatBoost  Const  LR_eng  LR_raw  LightGBM    RF  XGBoost
+mix                                                                     
+Binary GGBFS        53.9   35.3    43.8    42.5      54.8  49.5     57.2
+Binary fly ash      54.4   35.3    43.6    42.5      53.5  50.0     56.5
+Control (OPC)       54.8   35.3    45.6    44.3      54.2  50.4     57.7
+Ternary             52.9   35.3    41.9    40.8      53.0  48.4     55.7
+
+measured 28 d: {'Control (OPC)': 52.04, 'Binary GGBFS': 53.18, 'Binary fly ash': 54.23, 'Ternary': 55.23}
+
+MAE over model seeds (mean, SD):
+          MAE_all       MAE_ge3d       MAE_28d      
+            mean   std     mean   std    mean   std
+learner                                            
+CatBoost    3.37  0.18     2.39  0.22    2.17  0.51
+LightGBM    4.71  0.24     2.26  0.23    2.00  0.42
+XGBoost     3.67  0.29     3.11  0.29    3.20  0.58
+
+LOMO offset calibration (ages >= 3 d):
+      arm           learner  MAE_ge3d_raw  MAE_ge3d_calibrated
+       C          LightGBM          2.11                 2.18
+       C           XGBoost          1.86                 1.86
+       R          LightGBM          3.68                 3.61
+       R           XGBoost          3.17                 3.12
+       U          CatBoost          1.99                 2.16
+       U             Const         10.25                 6.47
+       U            LR_eng          4.62                 4.27
+       U            LR_raw          4.63                 4.76
+       U          LightGBM          2.01                 2.06
+       U                RF          3.39                 2.94
+       U           XGBoost          3.07                 3.12
+baseline       AgeMean_UCI          7.80                 6.13
+baseline      Const_global         11.14                11.05
+baseline EC2_known28_s0.20         11.08                 7.20
+baseline EC2_known28_s0.25          9.42                 6.77
+baseline EC2_known28_s0.38          5.65                 5.74
+baseline      WB+EC2_s0.20          7.26                 7.56
+baseline      WB+EC2_s0.25          6.22                 6.88
+baseline      WB+EC2_s0.38          5.75                 5.90

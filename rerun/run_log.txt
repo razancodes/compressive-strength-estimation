@@ -1,0 +1,4 @@
+1200 units, 1200 to do, workers=4, threads=2, trials=30
+[1/1200]     378s  s0_U_Full_CatBoost_f1.json  (375s)
+[2/1200]     514s  s0_U_Full_CatBoost_f0.json  (512s)
+[3/1200]     685s  s0_U_Full_CatBoost_f3.json  (682s)

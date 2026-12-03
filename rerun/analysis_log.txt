@@ -1,0 +1,123 @@
+1380 units loaded; seeds=[np.int64(0), np.int64(1), np.int64(2), np.int64(3)]; arms=['C', 'R', 'Ru', 'U', 'Ufam', 'Ufam05', 'Ufam125', 'Urand']
+
+== leakage ladder (pooled OOF)
+ window  learner  r2_R  r2_R_sd  rmse_R  rmse_R_sd  mae_R  seeds_R  r2_M  r2_M_sd  rmse_M  rmse_M_sd  mae_M  seeds_M  r2_F  r2_F_sd  rmse_F  rmse_F_sd  mae_F  seeds_F  r2_F05  r2_F05_sd  rmse_F05  rmse_F05_sd  mae_F05  seeds_F05  r2_F125  r2_F125_sd  rmse_F125  rmse_F125_sd  mae_F125  seeds_F125
+    W3  XGBoost 0.800    0.010   4.257      0.110  3.019      3.0 0.782    0.011   4.438      0.115  3.130        4 0.644    0.085   5.646      0.687  4.488      3.0     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+    W7  XGBoost   NaN      NaN     NaN        NaN    NaN      NaN 0.848    0.009   4.814      0.135  3.288        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+   W14  XGBoost   NaN      NaN     NaN        NaN    NaN      NaN 0.830    0.012   4.966      0.172  3.485        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+  Full  XGBoost 0.934    0.003   4.171      0.091  2.738      3.0 0.898    0.004   5.199      0.104  3.597        4 0.759    0.005   7.986      0.078  6.267      3.0   0.869      0.007     5.892        0.165    4.238        2.0    0.741       0.011      8.290         0.170     6.527         2.0
+    W3 CatBoost   NaN      NaN     NaN        NaN    NaN      NaN 0.783    0.024   4.424      0.249  3.139        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+    W7 CatBoost   NaN      NaN     NaN        NaN    NaN      NaN 0.865    0.012   4.531      0.194  3.174        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+   W14 CatBoost   NaN      NaN     NaN        NaN    NaN      NaN 0.841    0.021   4.791      0.322  3.387        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+  Full CatBoost   NaN      NaN     NaN        NaN    NaN      NaN 0.899    0.005   5.167      0.120  3.523        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+    W3 LightGBM 0.762    0.011   4.637      0.111  3.324      3.0 0.723    0.039   5.000      0.341  3.504        4 0.635    0.047   5.737      0.372  4.567      3.0     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+    W7 LightGBM   NaN      NaN     NaN        NaN    NaN      NaN 0.830    0.011   5.091      0.170  3.475        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+   W14 LightGBM   NaN      NaN     NaN        NaN    NaN      NaN 0.815    0.022   5.170      0.313  3.575        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+  Full LightGBM 0.936    0.003   4.127      0.102  2.628      3.0 0.895    0.007   5.279      0.184  3.591        4 0.749    0.021   8.146      0.339  6.432      3.0   0.862      0.002     6.045        0.050    4.264        2.0    0.711       0.025      8.749         0.374     7.012         2.0
+    W3       RF 0.784    0.020   4.421      0.209  3.170      3.0 0.774    0.025   4.512      0.250  3.266        4 0.700    0.022   5.211      0.190  4.100      3.0     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+    W7       RF   NaN      NaN     NaN        NaN    NaN      NaN 0.840    0.011   4.940      0.160  3.493        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+   W14       RF   NaN      NaN     NaN        NaN    NaN      NaN 0.831    0.012   4.944      0.180  3.518        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+  Full       RF 0.913    0.004   4.806      0.105  3.373      3.0 0.892    0.007   5.356      0.179  3.765        4 0.744    0.017   8.230      0.272  6.530      3.0     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+    W3   LR_raw 0.824    0.010   3.991      0.109  2.946      3.0 0.833    0.005   3.887      0.055  2.900        4 0.813    0.014   4.110      0.158  3.160      3.0     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+    W7   LR_raw   NaN      NaN     NaN        NaN    NaN      NaN 0.828    0.009   5.120      0.134  3.733        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+   W14   LR_raw   NaN      NaN     NaN        NaN    NaN      NaN 0.812    0.010   5.214      0.143  3.889        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+  Full   LR_raw 0.815    0.001   6.994      0.026  5.456      3.0 0.807    0.001   7.146      0.027  5.558        4 0.750    0.009   8.131      0.152  6.413      3.0     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+    W3   LR_eng 0.816    0.017   4.077      0.190  3.047      3.0 0.826    0.005   3.969      0.054  3.007        4 0.764    0.026   4.617      0.257  3.681      3.0     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+    W7   LR_eng   NaN      NaN     NaN        NaN    NaN      NaN 0.839    0.012   4.948      0.179  3.640        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+   W14   LR_eng   NaN      NaN     NaN        NaN    NaN      NaN 0.814    0.013   5.186      0.178  3.862        4   NaN      NaN     NaN        NaN    NaN      NaN     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+  Full   LR_eng 0.818    0.001   6.944      0.018  5.413      3.0 0.806    0.004   7.167      0.079  5.562        4 0.623    0.004   9.993      0.055  7.965      3.0     NaN        NaN       NaN          NaN      NaN        NaN      NaN         NaN        NaN           NaN       NaN         NaN
+  arm window  learner  n_seeds            R2        RMSE
+    U   Full CatBoost        4  0.899+-0.005  5.17+-0.12
+    U   Full    Const        4 -0.002+-0.002 16.29+-0.02
+    U   Full   LR_eng        4  0.806+-0.004  7.17+-0.08
+    U   Full   LR_raw        4  0.807+-0.001  7.15+-0.03
+    U   Full LightGBM        4  0.895+-0.007  5.28+-0.18
+    U   Full       RF        4  0.892+-0.007  5.36+-0.18
+    U   Full  XGBoost        4  0.898+-0.004    5.2+-0.1
+    U    W14 CatBoost        4  0.841+-0.021  4.79+-0.32
+    U    W14    Const        4 -0.006+-0.004 12.07+-0.02
+    U    W14   LR_eng        4  0.814+-0.013  5.19+-0.18
+    U    W14   LR_raw        4   0.812+-0.01  5.21+-0.14
+    U    W14 LightGBM        4  0.815+-0.022  5.17+-0.31
+    U    W14       RF        4  0.831+-0.012  4.94+-0.18
+    U    W14  XGBoost        4   0.83+-0.012  4.97+-0.17
+    U     W3 CatBoost        4  0.783+-0.024  4.42+-0.25
+    U     W3    Const        4 -0.012+-0.009  9.57+-0.04
+    U     W3   LR_eng        4  0.826+-0.005  3.97+-0.05
+    U     W3   LR_raw        4  0.833+-0.005  3.89+-0.06
+    U     W3 LightGBM        4  0.723+-0.039   5.0+-0.34
+    U     W3       RF        4  0.774+-0.025  4.51+-0.25
+    U     W3  XGBoost        4  0.782+-0.011  4.44+-0.12
+    U     W7 CatBoost        4  0.865+-0.012  4.53+-0.19
+    U     W7    Const        4 -0.009+-0.003  12.4+-0.02
+    U     W7   LR_eng        4  0.839+-0.012  4.95+-0.18
+    U     W7   LR_raw        4  0.828+-0.009  5.12+-0.13
+    U     W7 LightGBM        4   0.83+-0.011  5.09+-0.17
+    U     W7       RF        4   0.84+-0.011  4.94+-0.16
+    U     W7  XGBoost        4  0.848+-0.009  4.81+-0.14
+Urand   Full   LR_eng        3  0.818+-0.001  6.94+-0.02
+Urand   Full   LR_raw        3  0.815+-0.001  6.99+-0.03
+Urand   Full LightGBM        3  0.936+-0.003   4.13+-0.1
+Urand   Full       RF        3  0.913+-0.004  4.81+-0.11
+Urand   Full  XGBoost        3  0.934+-0.003  4.17+-0.09
+Urand     W3   LR_eng        3  0.816+-0.017  4.08+-0.19
+Urand     W3   LR_raw        3   0.824+-0.01  3.99+-0.11
+Urand     W3 LightGBM        3  0.762+-0.011  4.64+-0.11
+Urand     W3       RF        3   0.784+-0.02  4.42+-0.21
+Urand     W3  XGBoost        3     0.8+-0.01  4.26+-0.11
+
+== window_vs_full
+                                                     comparison  rmse_a  rmse_b  diff_a_minus_b  ci95     p  n_pairs
+   XGBoost: W3-window model - Full-window model, rows Age<=3 d   4.331   4.049           0.282 0.712 0.418       20
+  CatBoost: W3-window model - Full-window model, rows Age<=3 d   4.340   4.089           0.251 0.650 0.429       20
+  LightGBM: W3-window model - Full-window model, rows Age<=3 d   4.873   4.280           0.593 0.877 0.173       20
+        RF: W3-window model - Full-window model, rows Age<=3 d   4.422   4.516          -0.094 0.475 0.683       20
+    LR_eng: W3-window model - Full-window model, rows Age<=3 d   3.904   5.692          -1.788 0.960 0.001       20
+    LR_raw: W3-window model - Full-window model, rows Age<=3 d   3.822   5.491          -1.669 0.760 0.000       20
+   XGBoost: W7-window model - Full-window model, rows Age<=7 d   4.705   4.552           0.153 0.515 0.542       20
+  CatBoost: W7-window model - Full-window model, rows Age<=7 d   4.423   4.471          -0.047 0.565 0.862       20
+  LightGBM: W7-window model - Full-window model, rows Age<=7 d   4.992   4.647           0.345 0.609 0.250       20
+        RF: W7-window model - Full-window model, rows Age<=7 d   4.856   4.707           0.149 0.218 0.168       20
+    LR_eng: W7-window model - Full-window model, rows Age<=7 d   4.821   6.333          -1.511 0.765 0.001       20
+    LR_raw: W7-window model - Full-window model, rows Age<=7 d   5.006   5.961          -0.955 0.730 0.013       20
+ XGBoost: W14-window model - Full-window model, rows Age<=14 d   4.861   4.663           0.198 0.431 0.348       20
+CatBoost: W14-window model - Full-window model, rows Age<=14 d   4.661   4.547           0.114 0.645 0.716       20
+LightGBM: W14-window model - Full-window model, rows Age<=14 d   5.050   4.781           0.270 0.512 0.284       20
+      RF: W14-window model - Full-window model, rows Age<=14 d   4.851   4.820           0.032 0.205 0.751       20
+  LR_eng: W14-window model - Full-window model, rows Age<=14 d   5.084   6.067          -0.983 0.776 0.016       20
+  LR_raw: W14-window model - Full-window model, rows Age<=14 d   5.122   5.755          -0.633 0.683 0.067       20
+
+== arm
+                    comparison  rmse_a  rmse_b  diff_a_minus_b  ci95     p  n_pairs
+    XGBoost W3: arm C - arm U   4.435   4.331           0.104 0.353 0.546       20
+    XGBoost W3: arm R - arm U   4.509   4.331           0.178 0.474 0.442       20
+   XGBoost W3: arm R - arm Ru   4.509   4.652          -0.143 0.341 0.392       20
+   XGBoost W3: arm Ru - arm U   4.652   4.331           0.321 0.530 0.221       20
+   LightGBM W3: arm C - arm U   4.899   4.873           0.026 0.177 0.761       20
+   LightGBM W3: arm R - arm U   5.116   4.873           0.243 0.918 0.586       20
+  LightGBM W3: arm R - arm Ru   5.116   5.165          -0.049 0.449 0.822       20
+  LightGBM W3: arm Ru - arm U   5.165   4.873           0.292 1.090 0.581       20
+    XGBoost W7: arm C - arm U   4.720   4.705           0.015 0.415 0.942       20
+    XGBoost W7: arm R - arm U   4.847   4.705           0.141 0.825 0.724       20
+   XGBoost W7: arm R - arm Ru   4.847   4.978          -0.132 0.502 0.589       20
+   XGBoost W7: arm Ru - arm U   4.978   4.705           0.273 0.767 0.465       20
+   LightGBM W7: arm C - arm U   5.046   4.992           0.054 0.342 0.745       20
+   LightGBM W7: arm R - arm U   5.273   4.992           0.281 0.486 0.242       20
+  LightGBM W7: arm R - arm Ru   5.273   5.205           0.067 0.423 0.743       20
+  LightGBM W7: arm Ru - arm U   5.205   4.992           0.214 0.496 0.379       20
+   XGBoost W14: arm C - arm U   4.736   4.861          -0.126 0.374 0.490       20
+   XGBoost W14: arm R - arm U   5.019   4.861           0.158 0.484 0.502       20
+  XGBoost W14: arm R - arm Ru   5.019   5.118          -0.098 0.448 0.651       20
+  XGBoost W14: arm Ru - arm U   5.118   4.861           0.256 0.528 0.323       20
+  LightGBM W14: arm C - arm U   5.097   5.050           0.047 0.275 0.726       20
+  LightGBM W14: arm R - arm U   5.315   5.050           0.265 0.617 0.380       20
+ LightGBM W14: arm R - arm Ru   5.315   5.322          -0.007 0.320 0.964       20
+ LightGBM W14: arm Ru - arm U   5.322   5.050           0.272 0.577 0.337       20
+  XGBoost Full: arm C - arm U   5.217   5.148           0.069 0.198 0.473       20
+  XGBoost Full: arm R - arm U   5.523   5.148           0.375 0.495 0.129       20
+ XGBoost Full: arm R - arm Ru   5.523   5.435           0.088 0.505 0.720       20
+ XGBoost Full: arm Ru - arm U   5.435   5.148           0.288 0.520 0.262       20
+ LightGBM Full: arm C - arm U   5.256   5.223           0.033 0.253 0.787       20
+ LightGBM Full: arm R - arm U   5.664   5.223           0.442 0.433 0.046       20
+LightGBM Full: arm R - arm Ru   5.664   5.609           0.056 0.333 0.730       20
+LightGBM Full: arm Ru - arm U   5.609   5.223           0.386 0.483 0.111       20
